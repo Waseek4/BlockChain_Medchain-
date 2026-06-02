@@ -1,0 +1,16 @@
+graph LR
+    subgraph Genesis["Block 0 (Genesis)"]
+        G["index: 0<br/>prev_hash: 0<br/>data: Genesis<br/>nonce / hash"]
+    end
+    subgraph B1["Block 1"]
+        B1d["index: 1<br/>prev_hash: hash(0)<br/>data: add patient 101<br/>nonce / hash"]
+    end
+    subgraph B2["Block 2"]
+        B2d["index: 2<br/>prev_hash: hash(1)<br/>data: add patient 102<br/>nonce / hash"]
+    end
+    subgraph B3["Block 3"]
+        B3d["index: 3<br/>prev_hash: hash(2)<br/>data: transfer 101<br/>nonce / hash"]
+    end
+    G -->|previous_hash| B1d
+    B1d -->|previous_hash| B2d
+    B2d -->|previous_hash| B3d

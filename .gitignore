@@ -1,0 +1,26 @@
+# Secrets - NEVER commit
+.env
+*.env
+hardhat-tests/.env
+
+# Node
+node_modules/
+hardhat-tests/node_modules/
+package-lock.json
+hardhat-tests/package-lock.json
+
+# Hardhat build artifacts
+hardhat-tests/artifacts/
+hardhat-tests/cache/
+hardhat-tests/_hh3_backup/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Temp working copies
+Report_updated.docx
